@@ -66,6 +66,7 @@ data_structure/
 │   └── Task_4_Hospital_Medicine_Expiry_Management.cpp
 ├── Theoritical Notes DS/           # Lecture Slides & Reference PDFs
 │   ├── Binary_Search_Tree.pdf
+│   ├── Chapter 10_Heapsort.pdf
 │   ├── Chapter 8_DS.pdf
 │   └── Tree_01.pdf
 ├── .gitignore
@@ -141,6 +142,7 @@ data_structure/
 
 ### 8. Theoretical Reference Notes ([`Theoritical Notes DS`](./Theoritical%20Notes%20DS))
 - [`Binary_Search_Tree.pdf`](./Theoritical%20Notes%20DS/Binary_Search_Tree.pdf) — BST properties, searching, insertion, and deletion cases
+- [`Chapter 10_Heapsort.pdf`](./Theoritical%20Notes%20DS/Chapter%2010_Heapsort.pdf) — Binary Heaps, `MAX-HEAPIFY`, `BUILD-MAX-HEAP`, `HEAPSORT`, and Priority Queues (`EXTRACT-MAX/MIN`, `INCREASE-KEY`, `INSERT`)
 - [`Chapter 8_DS.pdf`](./Theoritical%20Notes%20DS/Chapter%208_DS.pdf) — Trees and hierarchical data structures reference
 - [`Tree_01.pdf`](./Theoritical%20Notes%20DS/Tree_01.pdf) — Introduction to tree terminology and traversals
 

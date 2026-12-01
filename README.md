@@ -49,6 +49,7 @@ A quick technical reference of the core data structures implemented across the m
 | **Self-Balancing AVL Tree** | [`Lab_08`](./Lab_08_Tree) | $\Theta(\log n)$ | $\Theta(\log n)$ | $\Theta(\log n)$ | $\Theta(\log n)$ | $\mathcal{O}(n)$ |
 | **Binary Heap (Max / Min)** | [`Lab_09`](./Lab_09_Heap) | $\Theta(1)$ | $\mathcal{O}(n)$ | $\mathcal{O}(\log n)$ | $\mathcal{O}(\log n)$ | $\mathcal{O}(n)$ |
 | **Heap Sort** | [`Lab_09`](./Lab_09_Heap) | — | — | $\mathcal{O}(n \log n)$ | $\mathcal{O}(n \log n)$ | $\mathcal{O}(n)$ |
+| **Hash Table (Linear Probing)** | [`Lab_10`](./lab_10_hashing) | $\mathcal{O}(1)$ avg | $\mathcal{O}(1)$ avg | $\mathcal{O}(1)$ avg | $\mathcal{O}(1)$ avg | $\mathcal{O}(n)$ |
 
 ---
 
@@ -145,6 +146,18 @@ Complete binary tree construction using explicit node pointers, Breadth-First (L
 
 ---
 
+### 8. Hash Tables & Linear Probing — [`lab_10_hashing`](./lab_10_hashing)
+Array-based Hash Tables of size 10 using modulo hashing (`key % SIZE`) and Linear Probing for collision resolution.
+
+| Source File | Core Concept | Applied Engineering Scenario |
+| :--- | :--- | :--- |
+| [`Task_1_Hospital_Patient_Registration.cpp`](./lab_10_hashing/Task_1_Hospital_Patient_Registration.cpp) | Hash Table & Linear Probing | Hospital patient registration system indexed by Patient ID |
+| [`Task_2_Library_Book_Management.cpp`](./lab_10_hashing/Task_2_Library_Book_Management.cpp) | Hash Table & Linear Probing | University library book management system indexed by Book ID |
+| [`Task_3_University_Course_Registration.cpp`](./lab_10_hashing/Task_3_University_Course_Registration.cpp) | Hash Table & Linear Probing | Course registration record system indexed by Registration ID |
+| [`Task_4_Online_Shopping_Order_Management.cpp`](./lab_10_hashing/Task_4_Online_Shopping_Order_Management.cpp) | Hash Table & Linear Probing | Online shopping order management system with wrap-around Linear Probing |
+
+---
+
 ## 📚 Theoretical Reference Notes
 
 Curated lecture decks and theoretical reference material located in [`Theoritical Notes DS/`](./Theoritical%20Notes%20DS):
@@ -155,6 +168,7 @@ Curated lecture decks and theoretical reference material located in [`Theoritica
 | 📄 **[`Chapter 8_DS.pdf`](./Theoritical%20Notes%20DS/Chapter%208_DS.pdf)** | Comprehensive chapter reference on hierarchical tree structures, representations, and recursive algorithms |
 | 📄 **[`Binary_Search_Tree.pdf`](./Theoritical%20Notes%20DS/Binary_Search_Tree.pdf)** | BST ordering invariant, recursive/iterative search, insertion mechanics, and the three structural cases of BST node deletion |
 | 📄 **[`Chapter 10_Heapsort.pdf`](./Theoritical%20Notes%20DS/Chapter%2010_Heapsort.pdf)** | Complete binary trees, Max/Min-Heap properties, `MAX-HEAPIFY` ($\mathcal{O}(\log n)$), `BUILD-MAX-HEAP` ($\mathcal{O}(n)$), in-place `HEAPSORT` ($\mathcal{O}(n \log n)$), and Priority Queue operations (`EXTRACT-MAX/MIN`, `INCREASE-KEY`, `INSERT`) |
+| 📄 **[`Lab_10_Hash_Functions_Manual.pdf`](./Theoritical%20Notes%20DS/Lab_10_Hash_Functions_Manual.pdf)** | Hashing fundamentals, modulo hash functions, Hash Table structure, collisions, and Linear Probing |
 
 ---
 
@@ -205,10 +219,16 @@ data_structure/
 │   ├── Task_2_Hospital_Emergency_Management.cpp
 │   ├── Task_3_Online_Shopping_Order_Sorting.cpp
 │   └── Task_4_Hospital_Medicine_Expiry_Management.cpp
+├── lab_10_hashing/                 # Hash Tables, Modulo Hashing & Linear Probing
+│   ├── Task_1_Hospital_Patient_Registration.cpp
+│   ├── Task_2_Library_Book_Management.cpp
+│   ├── Task_3_University_Course_Registration.cpp
+│   └── Task_4_Online_Shopping_Order_Management.cpp
 ├── Theoritical Notes DS/           # Lecture Slides & Algorithmic Reference PDFs
 │   ├── Binary_Search_Tree.pdf
 │   ├── Chapter 10_Heapsort.pdf
 │   ├── Chapter 8_DS.pdf
+│   ├── Lab_10_Hash_Functions_Manual.pdf
 │   └── Tree_01.pdf
 ├── .gitignore
 └── README.md
